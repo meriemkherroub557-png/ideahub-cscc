@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IdeaHub · CSCC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="/86685_2.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="pixel-dither-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#/" class="brand" aria-label="IdeaHub CSCC Home">
+        <img class="bulb-icon" src="/86685_2.png" alt="" aria-hidden="true" />
+        <span class="brand-text">
+          <span class="brand-title">IdeaHub</span>
+          <span class="brand-sub">CSCC</span>
+        </span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <nav id="nav" class="nav"></nav>
+    </div>
+  </header>
+
+  <main class="container" id="app" tabindex="-1"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <footer class="footer container">CSCC Tech Department · IdeaHub</footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

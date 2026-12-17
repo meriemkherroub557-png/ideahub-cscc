@@ -1,0 +1,13 @@
+{
+  "name": "ideahub",
+  "version": "1.0.0",
+  "description": "IdeaHub – plateforme de gestion d'idées communautaires (CSCC Tech Department)",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/acceptance.test.js"
+  },
+  "license": "MIT"
+}
